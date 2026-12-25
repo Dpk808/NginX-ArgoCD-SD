@@ -37,4 +37,4 @@ NGINX Gateway Fabric handles the HTTP reverse-proxy/routing layer. The Kubernete
 - `argocd/`: Argo CD Application manifest.
 - `steps.md`: end-to-end setup and demonstration guide.
 
-See [steps.md](steps.md) and follow it in order.
+
