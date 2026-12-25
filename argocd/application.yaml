@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+    repoURL: https://github.com/Dpk808/NginX-ArgoCD-SD.git
     targetRevision: main
     path: k8s
   destination:
