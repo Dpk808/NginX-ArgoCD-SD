@@ -189,7 +189,7 @@ Manually deleted one of the running backend Pods to simulate a failure.
 
 This demonstrated how Kubernetes responds when a Pod managed by a Deployment becomes unavailable.
 
-![Delete a backend Pod](https://github.com/Dpk808/NginX-ArgoCD-SD/blob/main/Screenshots/3b%20Lets%20replica%20failure%20and%20recovery%20by%20deleting%20a%20pod.png)
+![Delete a backend Pod](https://github.com/Dpk808/NginX-ArgoCD-SD/blob/main/Screenshots/3b%20Lets%20check%20replica%20failure%20and%20recovery%20by%20deleting%20a%20pod.png)
 
 ### 3.3 Verify Automatic Pod Recovery
 
